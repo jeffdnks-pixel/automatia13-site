@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AutomatIA — Politique de confidentialité</title>
+<style>
+  :root { --navy: #0F172A; --cyan: #22D3EE; --grey: #444444; --bg: #F8FAFC; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    color: var(--grey);
+    background: var(--bg);
+    line-height: 1.65;
+  }
+  header { background: var(--navy); color: white; padding: 40px 24px; text-align: center; }
+  header h1 { margin: 0 0 6px 0; font-size: 1.7rem; }
+  header p { color: var(--cyan); margin: 0; font-size: 0.95rem; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 24px 80px 24px; }
+  section { margin-bottom: 32px; }
+  h2 { color: var(--navy); font-size: 1.15rem; border-left: 4px solid var(--cyan); padding-left: 12px; }
+  .summary-en {
+    background: white;
+    border: 1px solid #E2E8F0;
+    border-left: 4px solid var(--navy);
+    border-radius: 8px;
+    padding: 20px 24px;
+    margin: 24px 0 40px 0;
+    font-size: 0.95rem;
+  }
+  .summary-en h2 { border-left: none; padding-left: 0; margin-top: 0; }
+  ul { padding-left: 20px; }
+  li { margin-bottom: 8px; }
+  .meta { color: #94A3B8; font-size: 0.85rem; text-align: center; }
+  a { color: #0369A1; }
+  footer { text-align: center; padding: 24px; color: #94A3B8; font-size: 0.85rem; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>AutomatIA — Politique de confidentialité</h1>
+  <p>Privacy Policy</p>
+</header>
+
+<main>
+
+<p class="meta">Dernière mise à jour / Last updated: juillet 2026</p>
+
+<div class="summary-en">
+  <h2>English summary</h2>
+  <p>
+    AutomatIA (operated by Jeff Diniakos, independent, Marseille, France) provides a Gmail
+    automation service that reads a client's incoming emails to classify them and draft
+    suggested replies. <strong>No email is ever sent automatically</strong> — every draft is
+    reviewed and sent manually by the client. Email content is processed transiently by the
+    Anthropic Claude API solely to perform classification and drafting, and is not used to
+    train AI models or shared for advertising. AutomatIA's use and transfer of information
+    received from Google APIs adheres to the
+    <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>,
+    including the Limited Use requirements. Clients may revoke access at any time from their
+    Google Account security settings, and may contact
+    <a href="mailto:jeff.diniakos@gmail.com">jeff.diniakos@gmail.com</a> for any data request.
+  </p>
+</div>
+
+<section>
+  <h2>1. Qui traite vos données</h2>
+  <p>
+    Ce service (« AutomatIA ») est exploité à titre indépendant par Jeff Diniakos, Marseille,
+    France. Pour toute question relative à cette politique ou à vos données, contactez :
+    <a href="mailto:jeff.diniakos@gmail.com">jeff.diniakos@gmail.com</a>.
+  </p>
+</section>
+
+<section>
+  <h2>2. Données concernées</h2>
+  <ul>
+    <li>Contenu des emails reçus sur la messagerie connectée : expéditeur, objet, corps du message, noms des pièces jointes le cas échéant.</li>
+    <li>Métadonnées techniques nécessaires au fonctionnement (identifiant du message, identifiant du fil de discussion, statut lu/non lu).</li>
+    <li>Jetons d'autorisation OAuth (Google, ou autre fournisseur selon la messagerie du client), permettant l'accès à la messagerie tant que l'autorisation n'est pas révoquée.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>3. Finalité du traitement</h2>
+  <p>Ces données sont utilisées exclusivement pour :</p>
+  <ul>
+    <li>Classer automatiquement chaque email reçu (urgent, à traiter, sans action requise, publicité) ;</li>
+    <li>Rédiger une proposition de réponse enregistrée en brouillon, jamais envoyée automatiquement ;</li>
+    <li>Marquer les emails traités comme lus, pour éviter un traitement en double ;</li>
+    <li>Générer un récapitulatif périodique envoyé au client lui-même.</li>
+  </ul>
+  <p>
+    Aucune donnée n'est utilisée à des fins publicitaires, de profilage commercial, ou revendue
+    à un tiers.
+  </p>
+</section>
+
+<section>
+  <h2>4. Sous-traitants et transferts</h2>
+  <ul>
+    <li>
+      <strong>Anthropic (API Claude)</strong> — le contenu de chaque email est transmis, de
+      façon ponctuelle et automatisée, à l'API Claude d'Anthropic pour effectuer la
+      classification et la rédaction du brouillon. Ce contenu n'est pas utilisé par Anthropic
+      pour entraîner ses modèles dans le cadre d'un usage API standard, et n'est pas conservé
+      au-delà du traitement de la requête, conformément aux conditions commerciales
+      d'Anthropic en vigueur.
+    </li>
+    <li>
+      <strong>Fournisseur de messagerie (Google, Microsoft, ou autre)</strong> — l'accès à la
+      boîte mail du client se fait via les API officielles du fournisseur, avec l'autorisation
+      explicite du client (OAuth), révocable à tout moment depuis les paramètres de sécurité
+      de son compte.
+    </li>
+  </ul>
+  <p>
+    Aucune autre transmission à un tiers n'est effectuée. L'utilisation et le transfert
+    d'informations reçues des API Google par ce service respectent la
+    <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>,
+    y compris les exigences de « Limited Use ».
+  </p>
+</section>
+
+<section>
+  <h2>5. Conservation des données</h2>
+  <p>
+    Le contenu des emails est traité de façon transitoire, le temps du traitement automatisé
+    (lecture, classification, rédaction, envoi du récapitulatif). Aucun corps d'email n'est
+    conservé de façon permanente par AutomatIA au-delà de ce traitement. Les jetons d'autorisation
+    sont conservés uniquement tant que l'accès n'est pas révoqué par le client.
+  </p>
+</section>
+
+<section>
+  <h2>6. Accès humain aux données</h2>
+  <p>
+    Le contenu des emails n'est pas consulté manuellement par l'exploitant de ce service, sauf
+    demande explicite du client dans le cadre d'un support technique ponctuel (ex. diagnostic
+    d'une erreur), ou obligation légale.
+  </p>
+</section>
+
+<section>
+  <h2>7. Vos droits (RGPD)</h2>
+  <p>Conformément au Règlement Général sur la Protection des Données, vous disposez d'un droit :</p>
+  <ul>
+    <li>d'accès, de rectification et d'effacement de vos données ;</li>
+    <li>de limitation et d'opposition au traitement ;</li>
+    <li>à la portabilité de vos données ;</li>
+    <li>de révoquer à tout moment l'autorisation d'accès à votre messagerie, directement depuis les paramètres de sécurité de votre compte Google (ou autre fournisseur) ;</li>
+    <li>d'introduire une réclamation auprès de la CNIL (<a href="https://www.cnil.fr" target="_blank" rel="noopener">www.cnil.fr</a>).</li>
+  </ul>
+  <p>
+    Pour exercer ces droits, contactez : <a href="mailto:jeff.diniakos@gmail.com">jeff.diniakos@gmail.com</a>.
+  </p>
+</section>
+
+<section>
+  <h2>8. Modifications de cette politique</h2>
+  <p>
+    Cette politique peut être mise à jour ponctuellement. La date de dernière mise à jour est
+    indiquée en haut de cette page.
+  </p>
+</section>
+
+</main>
+
+<footer>
+  AutomatIA — Jeff Diniakos — Marseille, France — <a href="./index.html">Retour à l'accueil</a>
+</footer>
+
+</body>
+</html>
